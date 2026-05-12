@@ -1,0 +1,13 @@
+{
+  "name": "quantum-quiz",
+  "version": "1.0.0",
+  "description": "A premium online quiz application.",
+  "main": "index.html",
+  "scripts": {
+    "start": "npx serve .",
+    "dev": "npx serve ."
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC"
+}
